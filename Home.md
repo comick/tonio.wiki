@@ -1,4 +1,4 @@
 Welcome to the tonio wiki!
 
-* [Quick start](quick_start)
-* [Reference assembly](reference_assembly)
+* [Quick start](Quick-Start)
+* [Reference assembly](Reference-Assembly)
