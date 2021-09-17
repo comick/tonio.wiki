@@ -7,7 +7,7 @@ You can use our reference assembly at [Reference assembly](https://github.com/co
 
 Releases are tagged upon build success. The build produces SD images for supported boards.
 
-Go to [Releases](https://github.com/comick/tonio/releases) and download the SD card image for Rpi 3.
+Go to [Releases](https://github.com/comick/tonio/releases) and download the SD card image for your board.
 
 Now flash and SD card with `$ sudo dd if=output/images/sdcard-raspberry3.img of=/dev/sdX && sync`, where `X` is the letter identifying you SD card block device.
 
