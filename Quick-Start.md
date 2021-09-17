@@ -24,11 +24,13 @@ Min size: 3638191104
 Max size: 4095737344
 ```
 
+**TODO: put this into a script. Something like `$ ./scripts/flash.sh /dev/sdX` which takes car of everything descript here.**
+
 2. Resize the partition with `$ sudo fatresize --size "$MAX_SIZE" /dev/sdX3`
 
 Command line Parted or one of its GUIs can be used as well.
 
-# Boot you brad new Tonio
+# Boot you brand new Tonio
 
 Plug the SD card into your board and switch it on: after a few seconds, the wireless network `tonio` should be around.
 
