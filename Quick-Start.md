@@ -1,7 +1,7 @@
-A step by step guide to go from BOM to a working Tonio starting from pre-built images.
+A step by step guide to go from BOM to a working Tonio using from pre-built images.
 
 # Bring the Hardware together
-You can use our reference assembly at [Reference assembly](https://github.com/comick/tonio/wiki/Reference-Assembly) to build a Tonio out of a Raspberry PI 3. Assemblies for other boards may follow in the future.
+You can use one of our [Reference Assemblies](https://github.com/comick/tonio/wiki/Reference-Assembly) for supported boards.
 
 # SD card setup
 
@@ -9,7 +9,7 @@ Releases are tagged upon build success. The build produces SD images for support
 
 Go to [Releases](https://github.com/comick/tonio/releases) and download the SD card image for your board.
 
-Now flash and SD card with `$ sudo dd if=output/images/sdcard-raspberry3.img of=/dev/sdX && sync`, where `X` is the letter identifying you SD card block device.
+Now flash and SD card with `$ sudo dd if=sdcard-configname.img of=/dev/sdX && sync`, where `X` is the letter identifying you SD card block device.
 
 > NOTE: The SD image is provided with almost zero-sized data partition, and shall be expanded to make room for your tracks and playlists.
 
