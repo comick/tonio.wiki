@@ -1,5 +1,6 @@
-Wiring things together
-----------------------
+# Initial setup
+
+# Wiring things together
 
 All aspects of `tonio` daemon are configured via `/etc/tonio.conf`, using `libconfuse` format.
 Linux chardev GPIO pin numbers apply. For debugging convenience `libgpiod` tools are made available as a tonio dependency.
@@ -9,8 +10,7 @@ Tonio daemon assumes SPI interface to RC522. GPIO switch and spid device can be 
 [Reference assembly documentation is under progress in the wiki](https://github.com/comick/tonio/wiki/Reference-Assembly).
 
 
-Access Tonio via network
-------------------------
+# Access Tonio via network
 
 Your tonio is up and running and a new wireless network should be around: its name is `tonio` and default password `toniocartonio`. Connect to it.
 
@@ -24,8 +24,7 @@ SSH access is also enabled by default `$ ssh root@tonio.local`. Default password
 Congratulations, you're done! Time to setup playlists and bind them to RFID tags.
 
 
-Playlists setup
-===============
+# Playlists setup
 
 Open the web interface status section at [http://tonio.local/#status](http://tonio.local/#status).
 Now move an unused RFID tag on the sensitive area and wait the status page to show you the unique tag id (a 8 digits hex string), say `${MY_TAG_ID}`.
