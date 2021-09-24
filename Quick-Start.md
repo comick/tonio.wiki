@@ -15,7 +15,7 @@ Now flash and SD card with `$ sudo dd if=sdcard-configname.img of=/dev/sdX && sy
 
 Here we'll use `fatresize` command (a piece of Parted tool):
 
-1. Get the maximum size of the fat partition by `$ sudo fatresize --info /dev/sdX3` (the data partition is the third one) and take note of the `Max size`:
+1. Get the maximum size of the fat partition by `$ sudo fatresize --info /dev/sdX3` (the data partition is the third one) and take note of the `Max size` into say `$MAX_SIZE`:
 
 ```fatresize 1.0.2 (07/03/08)
 FAT: fat32
@@ -26,9 +26,9 @@ Max size: 4095737344
 
 **TODO: put this into a script. Something like `$ ./scripts/flash.sh /dev/sdX` which takes car of everything descript here.**
 
-2. Resize the partition with `$ sudo fatresize --size "$MAX_SIZE" /dev/sdX3`
+2. Resize the partition with `$ sudo fatresize --size "$(($MAX_SIZE - 1))" /dev/sdX3`
 
-Command line Parted or one of its GUIs can be used as well.
+Command line `parted` or one of its GUIs can be used as well.
 
 # Boot you brand new Tonio
 
