@@ -1,10 +1,15 @@
-Building the root file system
------------------------------
+
+
+# Preparing to build
 
 [Download Buildroot](https://buildroot.org/download.html) and extract into some folder, say `$HOME/buildroot-2021.02.4`.
 Version 2021.02.4 is currently used. The project tries to keep current with latest LTS version of Buildroot.
 
 Clone this project in your favorite folder, say `$HOME/tonio`.
+
+> HINT: before building, you may want to add your pub key to `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/root/.ssh/authorized_keys` for faster SSH access.
+
+# Building Tonio root image
 
 ```
 $ cd $HOME/buildroot-2021.02.4
