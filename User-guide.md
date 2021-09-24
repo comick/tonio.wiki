@@ -19,8 +19,6 @@ The web interface allows to check Tonio status, read the log and manage playlist
 
 SSH access is also enabled by default `$ ssh root@tonio.local`. Default password is `tonio`.
 
-> HINT: before building, you may want to add your pub key to `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/root/.ssh/authorized_keys` for faster SSH access.
-
 Congratulations, you're done! Time to setup playlists and bind them to RFID tags.
 
 
