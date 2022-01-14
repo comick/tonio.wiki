@@ -1,12 +1,16 @@
 # Preparing your rootfs customizations
 
-You may want to customize network to directly connect to your home network or add ssh key pre-installed during development.
+When developing, you may want to customize network to directly connect to your home network or add ssh key pre-installed during development.
 Look into `rootfs_overlay` folder of your board of choice. Anything changed there, will override the root file system content.
 
 Convenient changes for development are:
 - setup interfaces and wpa to connect your home wireless network
-- disable hostapd
+  - copy `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/etc/interfaces.sample` and `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/etc/wpa_supplicant.conf.sample` removing the trailing `.sample`
+  - change content according to your home network settings
+- disable hostapd which may make problems on some setups
+  - just rename `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/etc/SXXhostapd` to something which is not picked up by init
 - install your ssh public key for faster access
+  - create a new file at `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/root/.ssh/authorized_keys` and add your public key there
 
 # Building the root file system
 
@@ -15,7 +19,7 @@ Version 2021.02.8 is currently used. The project tries to keep current with late
 
 Clone this project in your favorite folder, say `$HOME/tonio`.
 
-> HINT: before building, you may want to add your pub key to `$TONIO_SRC/board/$BOARD_NAME/rootfs_overlay/root/.ssh/authorized_keys` for faster SSH access.
+> HINT: before building, you may want to add your pub key to  for faster SSH access.
 
 # Building Tonio root image
 
