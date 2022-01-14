@@ -1,4 +1,4 @@
-# Preparing your rootfs customizations
+# Preparing your rootfs customization
 
 When developing, you may want to customize network to directly connect to your home network or add ssh key pre-installed during development.
 Look into `rootfs_overlay` folder of your board of choice. Anything changed there, will override the root file system content.
@@ -19,10 +19,6 @@ Version 2021.02.8 is currently used. The project tries to keep current with late
 
 Clone this project in your favorite folder, say `$HOME/tonio`.
 
-> HINT: before building, you may want to add your pub key to  for faster SSH access.
-
-# Building Tonio root image
-
 ```
 $ cd $HOME/buildroot-2021.02.8
 $ make BR2_EXTERNAL=$HOME/tonio tonio_raspberrypi3_defconfig
@@ -33,7 +29,7 @@ $ make
 
 Time to wait... Buildroot is building both toolchain and root image from the ground up, it will take some time. Kind half an hour or more.
 
-After a while you should see your command prompt again, preceeded by few lines resembling this:
+After a while you should see your command prompt again, preceded by few lines resembling this:
 
 ```
 ...
@@ -54,7 +50,7 @@ Make sure you have parted/fatresize installed, then flash your SD card with:
 $ make flash dev=/dev/sdX
 ```
 
-> NOTE: different boards may have different assumptions on SD layours. That is why the `flash.sh` script is kept board-specific.
+> NOTE: different boards may have different assumptions on SD layouts. That is why the `flash.sh` script is kept board-specific.
 
 that will write the image on your SD card and extend the FAT data partition till the end.
 
