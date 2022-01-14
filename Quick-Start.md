@@ -1,4 +1,4 @@
-A step by step guide to go from BOM to a working Tonio using from pre-built images.
+A step by step guide to go from BOM to a working Tonio starting from pre-built images.
 
 # Bring the Hardware together
 
@@ -16,4 +16,7 @@ where `X` is the letter identifying you SD card block device, e.g.: `/dev/sdb`.
 
 > NOTE: The script will also expand the data partition to its max possible extent. Just make sure `fatresize` and `parted` commands are in path.
 
-That's it! To learn how to your your brand new Tonio, please refer to the [user guide](../User-Guide).
+# Initial setup
+
+Your wiring may not fit default settings and you probably want to load new playlists.
+Initial setup is covered in the [user guide](../User-Guide).
