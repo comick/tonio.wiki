@@ -14,13 +14,12 @@ Convenient changes for development are:
 
 # Building the root file system
 
-[Download Buildroot](https://buildroot.org/download.html) and extract into some folder, say `$HOME/buildroot-2022.02`.
-Version 2022.02 is currently used. The project tries to keep current with latest LTS version of Buildroot.
+[Download Buildroot](https://buildroot.org/download.html) and extract into some folder, say `$HOME/buildroot-2022.02.1`. The project tries to keep current with latest LTS version of Buildroot. When uncertain, please refer to the version in use by [actions](https://github.com/comick/tonio/blob/master/.github/workflows/tonio.yml).
 
 Clone this project in your favorite folder, say `$HOME/tonio`.
 
 ```
-$ cd $HOME/buildroot-2022.02
+$ cd $HOME/buildroot-2022.02.1
 $ make BR2_EXTERNAL=$HOME/tonio tonio_raspberrypi3_defconfig
 $ make
 ```
@@ -44,7 +43,7 @@ That means your build is done and an image is ready for flashing you SD card.
 Writing image to an SD card
 ---------------------------
 
-Make sure you have parted/fatresize installed, then flash your SD card with:
+Make sure you have parted with fatresize installed, then flash your SD card with:
 
 ```
 $ make flash dev=/dev/sdX
