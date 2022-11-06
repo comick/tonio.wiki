@@ -2,7 +2,7 @@ A step by step guide to go from BOM to a working Tonio starting from pre-built i
 
 # Bring the Hardware together
 
-You can use one of the supported boards [reference assembliy](../Reference-Assembly)
+You can use one of the supported boards [reference assemblly](./Reference-Assembly)
 
 # SD card setup
 
