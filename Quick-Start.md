@@ -19,4 +19,4 @@ where `X` is the letter identifying you SD card block device, e.g.: `/dev/sdb`.
 # Initial setup
 
 Your wiring may not fit default settings and you probably want to load new playlists.
-Initial setup is covered in the [user guide](../User-Guide).
+Initial setup is covered in the [user guide](User-Guide).
