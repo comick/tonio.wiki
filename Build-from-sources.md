@@ -67,4 +67,4 @@ which will only flash the much smaller rootfs/boot partitions.
 
 Plug you SD card into the board and switch the device on.
 
-Time to switch to the [user guide](../User-Guide) for the initial setup.
+Time to switch to the [user guide](User-Guide) for the initial setup.
