@@ -1,21 +1,14 @@
 # Initial setup
 
-# Wiring things together
-
-All aspects of `tonio` daemon are configured via `/etc/tonio.conf`, using `libconfuse` format.
-Linux chardev GPIO pin numbers apply. For debugging convenience `libgpiod` tools are made available as a tonio dependency.
-
-Tonio daemon assumes SPI interface to RC522. GPIO switch and spid device can be configured via `/etc/tonio.conf`.
-
-[Reference assembly documentation is under progress in the wiki](https://github.com/comick/tonio/wiki/Reference-Assembly).
-
-
 # Access Tonio via network
 
 Your tonio is up and running and a new wireless network should be around: its name is `tonio` and default password `toniocartonio`. Connect to it.
 
 Once associated, access your Tonio web interface at [http://tonio.local].
-The web interface allows to check Tonio status, read the log and manage playlists.
+If this is the first time you access, you'll be presented with first setup page.
+Use that to fine tune the wiring according to your specific assembly.
+
+Once the first setup is over, the web interface allows to check Tonio status, read the log and manage playlists.
 
 SSH access is also enabled by default `$ ssh root@tonio.local`. Default password is `tonio`.
 
